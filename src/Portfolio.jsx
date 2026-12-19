@@ -321,7 +321,7 @@ export default function Portfolio() {
 
   const stats = [
     [`${PROJECTS.length}`, "Websites delivered"],
-    ["1.9 yrs", "Professional experience"],
+    ["2 years", "Professional experience"],
     [`${count("Shopify")}`, "Shopify stores"],
     [`${count("WordPress")}`, "WordPress sites"],
   ];
@@ -359,7 +359,7 @@ export default function Portfolio() {
             <h1 className="serif text-4xl sm:text-5xl lg:text-6xl font-medium leading-[1.05]">Sayali <span className="sk-grad-text">Kohad</span></h1>
             <p className="mt-3 text-lg" style={{ color: "var(--accent)" }}>Shopify &amp; WordPress Developer</p>
             <p className="mt-5 max-w-xl mx-auto md:mx-0 leading-relaxed" style={{ color: "var(--muted)" }}>
-              I build fast, responsive online stores and business websites. With 1.7 years of hands-on experience, I turn
+              I build fast, responsive online stores and business websites. With 2 years of hands-on experience, I turn
               designs into stores and sites that load quickly, look right on every screen and help clients sell.
             </p>
             <div className="mt-7 flex flex-wrap justify-center md:justify-start gap-3">
